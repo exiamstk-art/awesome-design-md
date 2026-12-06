@@ -45,6 +45,18 @@ It's just a markdown file. No Figma exports, no JSON schemas, no special tooling
 
 **This repo provides ready-to-use DESIGN.md files** extracted from real websites. 
 
+## Install as an Agent Skill
+
+The whole collection is also packaged as one agent skill (`SKILL.md` at the repo root). Install it with the [`skills`](https://github.com/vercel-labs/skills) CLI and your agent can pick the right DESIGN.md on its own ("build a pricing page that feels like Stripe"):
+
+```bash
+npx skills add exiamstk-art/awesome-design-md                    # interactive: choose agents
+npx skills add exiamstk-art/awesome-design-md -a claude-code -y  # Claude Code, this project
+npx skills add exiamstk-art/awesome-design-md -g -a claude-code  # Claude Code, all projects
+```
+
+It works with Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, Windsurf and the other agents the CLI supports. Requires Node.js 22+.
+
 ## Request a DESIGN.md
 
 You can [request a DESIGN.md](https://getdesign.md/request) for specific website, including private requests delivered exclusively to you.
